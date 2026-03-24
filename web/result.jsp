@@ -18,9 +18,10 @@
 
     // 简单的逻辑处理
     String message = "你好，" + name + "！";
-    if (name.contains("AI")) {
+    if (name.contains("AI")||name.contains("ai")) {
         message = "哇，你是 AI 派来的卧底吗，" + name + "？";
     }
+
 %>
 <%-- 下面是把 Java 变量显示在网页上 --%>
 <h1><%= message %></h1>

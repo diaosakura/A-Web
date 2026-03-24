@@ -9,7 +9,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="dadfcde0-0ba6-405f-a212-5a8632ee921c" name="更改" comment="不知道在做什么的网站" />
+    <list default="true" id="dadfcde0-0ba6-405f-a212-5a8632ee921c" name="更改" comment="不知道在做什么的网站">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/web/index.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/web/index.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/web/practice1_3.html" beforeDir="false" afterPath="$PROJECT_DIR$/web/practice1_3.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/web/result.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/web/result.jsp" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -26,6 +31,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;diaosakura&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:diaosakura/A-Web.git&quot;,
+    &quot;accountId&quot;: &quot;e6b59a53-98f1-41fc-b7d7-22a88bc0c5fc&quot;
+  }
+}</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/web/test.jsp" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
   </component>
@@ -66,6 +83,8 @@
     "project.structure.last.edited": "库",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -176,7 +195,10 @@
       <option name="presentableId" value="Default" />
       <updated>1773733341440</updated>
       <workItem from="1773733342486" duration="1655000" />
-      <workItem from="1773735126412" duration="2069000" />
+      <workItem from="1773735126412" duration="3035000" />
+      <workItem from="1773844554904" duration="13000" />
+      <workItem from="1774330457561" duration="991000" />
+      <workItem from="1774331462417" duration="4203000" />
     </task>
     <task id="LOCAL-00001" summary="不知道在做什么的网站">
       <option name="closed" value="true" />
@@ -186,7 +208,15 @@
       <option name="project" value="LOCAL" />
       <updated>1773748598754</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="不知道在做什么的网站">
+      <option name="closed" value="true" />
+      <created>1773748747283</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1773748747283</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -207,5 +237,9 @@
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
